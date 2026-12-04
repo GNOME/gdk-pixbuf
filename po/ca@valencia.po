@@ -33,7 +33,7 @@ msgstr ""
 "Project-Id-Version: gtk+ 2.8.2\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gdk-pixbuf/issues/new\n"
 "POT-Creation-Date: 2026-10-17 20:03+0000\n"
-"PO-Revision-Date: 2026-12-03 13:13+0000\n"
+"PO-Revision-Date: 2026-12-03 18:33+0000\n"
 "Last-Translator: Xavi Ivars <xavi.ivars@gmail.com>\n"
 "Language-Team: Catalan <Catalan <info@softcatala.org>>\n"
 "Language: ca@valencia\n"
@@ -188,11 +188,12 @@ msgstr "S'ha produït un error en escriure al fitxer d'imatge: %s"
 #: gdk-pixbuf/gdk-pixbuf-io.c:2388 gdk-pixbuf/gdk-pixbuf-io.c:2509
 #, c-format
 msgid "This build of gdk-pixbuf does not support saving the image format: %s"
-msgstr "Aquest muntatge de gdk-pixbuf no permet guardar el format d'imatge: %s"
+msgstr "Este muntatge de gdk-pixbuf no permet guardar el format d'imatge: %s"
 
 #: gdk-pixbuf/gdk-pixbuf-io.c:2419
 msgid "Insufficient memory to save image to callback"
-msgstr "No hi ha memòria suficient per a guardar la imatge a la crida de retorn"
+msgstr ""
+"No hi ha memòria suficient per a guardar la imatge a la crida de retorn"
 
 #: gdk-pixbuf/gdk-pixbuf-io.c:2432
 msgid "Failed to open temporary file"
@@ -426,7 +427,7 @@ msgstr "No s'ha pogut carregar el metafitxer"
 
 #: gdk-pixbuf/io-gdip-utils.c:881
 msgid "Unsupported image format for GDI+"
-msgstr "El GDI+ no funciona amb aquest format d'imatge"
+msgstr "El GDI+ no funciona amb este format d'imatge"
 
 #: gdk-pixbuf/io-gdip-utils.c:888
 msgid "Couldn’t save"
@@ -735,7 +736,7 @@ msgstr "El tipus d'imatge PNM en brut no és vàlid"
 
 #: gdk-pixbuf/io-pnm.c:667
 msgid "PNM image loader does not support this PNM subformat"
-msgstr "El carregador d'imatges PNM no permet aquest subformat PNM"
+msgstr "El carregador d'imatges PNM no permet este subformat PNM"
 
 #: gdk-pixbuf/io-pnm.c:754 gdk-pixbuf/io-pnm.c:991
 msgid "Raw PNM formats require exactly one whitespace before sample data"
